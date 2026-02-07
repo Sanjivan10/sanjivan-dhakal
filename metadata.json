@@ -1,0 +1,5 @@
+{
+  "name": "Idea2Grow AI Assistant",
+  "description": "An intelligent AI assistant for Idea2Grow.com, helping users find business ideas and blog insights using Gemini API with Google Search grounding.",
+  "requestFramePermissions": []
+}
